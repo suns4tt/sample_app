@@ -17,6 +17,7 @@ module ActiveSupport
 
     def log_in_as(user)
       session[:user_id] = user.id
+      session[:session_token] = user.session_token
     end
   end
 end
